@@ -1,3 +1,5 @@
+this is a fork that fixes compilation issues I had
+
 batsignal - Simple battery monitor
 ==================================
 batsignal is a lightweight battery daemon written in C that notifies the user
