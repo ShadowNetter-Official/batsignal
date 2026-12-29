@@ -82,7 +82,7 @@ void cleanup()
   }
 }
 
-void signal_handler()
+void signal_handler(int signum)
 {
   exit(EXIT_SUCCESS);
 }
